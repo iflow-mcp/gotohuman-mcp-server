@@ -1,5 +1,5 @@
 {
-  "name": "@gotohuman/mcp-server",
+  "name": "@iflow-mcp/gotohuman-mcp-server",
   "version": "0.1.2",
   "description": "MCP server for requesting human approvals with gotoHuman",
   "main": "./build/index.js",
